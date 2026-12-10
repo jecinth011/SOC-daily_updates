@@ -167,7 +167,9 @@ Only events 1, 5 and 16 appeared.
 
 Loaded a proper configuration file.
 
-> ✏️ **TODO:** Add the exact command (for example `sysmon64 -c <config-file>.xml`) and the name and author of the config you used.
+> ✏️ **TODO:** 
+
+look for sysmon.exe configuration guide.md for more 
 
 ### Result
 
