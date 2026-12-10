@@ -58,12 +58,15 @@ The VM now had a route to the internet, **but `apt` still failed**, which led to
 
 Even on the hotspot, `apt update` gave errors related to the system clock and an `apt` lock.
 
-> ✏️ **TODO:** Paste the exact error message here (remove anything personal).
+> ✏️ **TODO:** Configure SSH into my VM Oracle Box
+> Clock settings
+> Configure Ip address, get inside the SSH using commands to get started with Wazuh
 
 ### What I did
 
-> ✏️ **TODO:** List the commands you ran to fix it, in order.
-> To find them, run `history | grep -E "apt|timedatectl|date|dpkg"` and check `/var/log/apt/history.log` on the VM.
+> ✏️ **TODO:** 
+> changed to local time cause synchronization was creating more problems for me.
+> Use ip-4 a in ubuntu to see the ip address of my ethernet so that i can use that to install wazuh using powershell in admin priveliges.
 
 ### Result
 
