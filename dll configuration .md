@@ -11,7 +11,7 @@ A home lab that detects DLLs loaded from user-writable folders on Windows.
 
 ## Sysmon filter
 
-```xml
+```
 <ImageLoad onmatch="include">
   <ImageLoaded condition="contains">\Temp\</ImageLoaded>
   <ImageLoaded condition="contains">\AppData\</ImageLoaded>
@@ -21,7 +21,7 @@ A home lab that detects DLLs loaded from user-writable folders on Windows.
 
 ## Agent configuration (ossec.conf)
 
-```xml
+```
 <localfile>
   <location>Microsoft-Windows-Sysmon/Operational</location>
   <log_format>eventchannel</log_format>
@@ -41,7 +41,9 @@ rundll32.exe "$env:TEMP\test.dll,Test"
 
 A "missing entry" popup is expected.
 
-**Dashboard search:** `rule.id: 100100`
+**Dashboard search:** `data.win.eventdata.imageLoaded: *test.dll`
+<img width="677" height="82" alt="image" src="https://github.com/user-attachments/assets/a44cb296-165f-40a0-92d0-c5ebd5272cbb" />
+
 
 ## What an analyst should check
 
