@@ -23,7 +23,7 @@ Search for Windows PowerShell and select it as Run as administer to gain more pr
 ## STEP 2)
 I use
 ```powershell
-Enable-WindowsOptionalFeature -Online -FeatureName -Sysmon
+Enable-WindowsOptionalFeature -Online -FeatureName Sysmon
 ```
 which tells Sysmon feature to be enabled.
 
