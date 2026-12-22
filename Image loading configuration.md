@@ -113,11 +113,11 @@ A popup about a missing entry point is normal. Then I run the `Get-WinEvent` com
 Remove-Item $env:TEMP\test.dll
 ```
 
-**Result of the test:** *(add what you see here)*
+**Result of the test:** 
 
 ## Step 7: Confirm the events reach Wazuh
 
-*To be added after testing.*
+
 
 ## Troubleshooting
 
