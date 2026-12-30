@@ -46,5 +46,6 @@ A running log of what I've been building and learning in my home SOC lab—setup
 
 ### 5. Threat Reading Notes
 - **Behind the Scenes of Web Attacks**[https://github.com/jecinth011/SOC-daily_updates/blob/main/Behind-the-scenes-of-online-attacks-article.md] — Summary of Canali & Balzarotti (NDSS 2013) on high-interaction web honeypots, attacker workflows (scout → exploit → web shell → human login), and common post-exploitation goals.` — Creating the VM, installing Ubuntu Server, extending the root volume (29 GB → 57 GB), and installing Wazuh 4.14 all-in-one.
+- **CRYPTOJACKING: Everything you need to know! [https://jesstheultracuriouswoman.substack.com/p/cryptojacking-the-attack-that-doesnt]-- the attack that doesn't even seem like a attack 
 - `02-networking.md` — Bridged vs. NAT vs. Host-only adapters, SSH port forwarding (`2222` → `22`), and captive-portal Wi-Fi issues.
 - `03-troubleshooting.md` — Issues hit during setup and how they were fixed (wrong config files, `grep 514` matching `1514`, Wazuh service checks).
